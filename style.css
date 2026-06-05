@@ -1,0 +1,250 @@
+*{
+    box-sizing: border-box;
+    text-align: center;
+}
+.box1{
+    border: 5px inset;
+    font-size: large;
+    text-align: center;
+    width: 250px;
+    height: 350px;
+    transform:translate(50%, 50%); 
+    box-shadow: 5px 9px 13px;
+    border-color: white;
+}
+            #textSignin{
+                position:relative;
+                top: 0.3cm;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            }
+
+            #para1{
+                position: relative;
+                top: 0.2cm;
+            }
+
+            #E-mail1{
+                padding: 0.2cm;
+                background-color: rgb(224, 188, 188);
+                border-style: unset;
+            }
+
+            #Password1{
+                padding: 0.2cm;
+                background-color: rgb(224, 188, 188);
+                transform: translateY(25%);
+                border-style:unset
+            }
+
+            #para2{
+                position: relative;
+                top: 0.2cm;
+                transform:scale(0.9)
+            }
+
+            .signinbutton{
+                border-radius: 20cm;
+                border-style: unset;
+                border-width: 10cm;
+                width: 3cm;
+                transform: scale(1.3);
+                background-color: rgb(235, 64, 64);
+                color:aliceblue;
+                text-transform: unset;
+                font-size: 0.3cm;
+                transition: transform 0.2s ease;
+            }    
+            .signinbutton:active{
+                transform: scale(1.0);
+            }
+
+            .fa-facebook{
+                font-size: 30px;
+                position: relative;
+                right: 0.3cm;
+                transform: scale(0.9);
+                transform: translate(10, 10);
+            }
+            
+            .fa-twitter{
+                font-size: 30px;
+                position: relative;
+                transform: scale(0.9);
+                left: 0.1cm;
+            }
+
+            .fa-instagram{
+                font-size: 30px;
+                position: relative;
+                left: 0.4cm;
+                transform: scale(0.9);
+            }
+       
+.box2{
+    border: 5px inset;
+    font-size: large;
+    text-align: center;
+    width: 250px;
+    height: 352px;
+    transform:translate(149%, -50%);   
+    box-shadow: 3px 8px 13px;
+    background-color: red;
+    border-color: red;
+}
+
+        #hello{
+            color: white;
+            position: relative;
+            top: 2.2cm;
+        }
+
+        #para3{
+            color: white;
+            position: relative;
+            top: 2.2cm;
+            text-shadow: 1px 2px 13px black;
+            transform: scale(0.9);
+        }
+
+        .signupbutton{
+            position: relative;
+            top: 2.5cm;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            border-style: solid;
+            border-color: white;
+            border-radius: 2cm;
+            transform: scale(2);
+            width: 2cm;
+            font-size: 0.2cm;
+            background-color: red;
+            color: white;
+            transition: transform 0.2s ease;
+            }    
+        .signupbutton:active{
+            transform: scale(1.8);
+        }
+            
+.box3{
+    border: 5px inset;
+    font-size: large;
+    text-align: center;
+    width: 250px;
+    height: 352px;
+    transform:translate(249%, -150%);
+    box-shadow: 3px 8px 13px;
+    background-color: red;
+    border-color: red;   
+}
+
+        #welcome{
+            color: white;
+            position: relative;
+            top: 2.2cm;
+        }
+
+        #para4{
+            color: white;
+            position: relative;
+            top: 2.2cm;
+            text-shadow: 1px 2px 13px black;
+            transform: scale(0.9);
+        }
+
+        .signinbutton2{
+            position: relative;
+            top: 1.9cm;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            border-style: solid;
+            border-color: white;
+            border-radius: 2cm;
+            transform: scale(2);
+            width: 2cm;
+            font-size: 0.2cm;
+            background-color: red;
+            color: white;
+            transition: transform 0.2s ease;
+            }    
+        .signinbutton2:active{
+            transform: scale(1.8);
+        }
+            
+
+.box4{
+    border: 5px inset;
+    font-size: large;
+    text-align: center;
+    width: 250px;
+    height: 352px;
+    transform:translate(349%, -250%);
+    box-shadow: 3px 8px 13px;
+    
+}
+
+            #create{
+                position:relative;
+                top: 0.3cm;
+                font-size: 0.9cm;
+                width: auto;
+                transform: scale(0.9);
+            }
+
+            #para5{
+                position: relative;
+                top: 0.2cm;
+                transform: scale(0.9);
+            }
+
+            #name{
+                padding: 0.2cm;
+                background-color: rgb(224, 188, 188);
+                border-style: unset;
+            }
+
+            #E-mail2{
+                padding: 0.2cm;
+                background-color: rgb(224, 188, 188);
+                transform: translateY(25%);
+                border-style:unset;
+            }
+
+            #password2{
+                padding: 0.2cm;
+                background-color: rgb(224, 188, 188);
+                transform: translateY(50%);
+                border-style:unset;
+            }
+
+            .signupbutton2{
+                        border-radius: 20cm;
+                        border-style: unset;
+                        border-width: 10cm;
+                        width: 3cm;
+                        transform: scale(1.3);
+                        background-color: rgb(235, 64, 64);
+                        color:aliceblue;
+                        text-transform: unset;
+                        font-size: 0.3cm;
+                        position: relative;
+                        top: 0.9cm;
+                        transition: transform 0.2s ease;
+            }    
+            .signupbutton2:active{
+                transform: scale(1.0);
+            }
+            
+
+.bigbox1,
+.bigbox2 {
+    transition: transform 0.8s ease-in-out;
+    position: relative;
+}
+
+/* when clicking SIGN UP */
+.bigbox2.slide-left {
+    transform: translateX(-13%);
+}
+
+/* when clicking SIGN IN */
+.bigbox1.slide-right {
+    transform: translateX(20%);
+}
